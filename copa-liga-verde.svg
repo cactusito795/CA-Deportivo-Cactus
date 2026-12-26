@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="silver" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".5" stop-color="#b9c9c0"/>
+      <stop offset="1" stop-color="#63776d"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#51ef7c"/>
+      <stop offset="1" stop-color="#087b31"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="120" cy="220" rx="59" ry="9" fill="#000" opacity=".24"/>
+  <path d="M67 45H42c0 27 13 43 39 53M173 45h25c0 27-13 43-39 53" fill="none" stroke="url(#silver)" stroke-linecap="round" stroke-width="14"/>
+  <path d="M63 31h114v27c0 45-18 71-57 89-39-18-57-44-57-89z" fill="url(#silver)"/>
+  <path d="M78 45h84v14c0 34-13 54-42 69-29-15-42-35-42-69z" fill="#e6eee9"/>
+  <path d="M95 45h16v75c-7-5-12-10-16-16zM129 45h16v59c-4 6-9 11-16 16z" fill="url(#emerald)"/>
+  <path d="M120 58l6 13 15 1-11 9 4 14-14-8-14 8 4-14-11-9 15-1z" fill="#d39a2e"/>
+  <path d="M103 145h34v23h-34z" fill="url(#emerald)"/>
+  <path d="M89 166h62v17H89z" fill="url(#silver)"/>
+  <path d="M80 183h80v18H80z" fill="url(#emerald)"/>
+  <path d="M71 201h98v14H71z" fill="url(#silver)"/>
+</svg>

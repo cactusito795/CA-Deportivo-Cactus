@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff0a6"/>
+      <stop offset=".48" stop-color="#e0aa35"/>
+      <stop offset="1" stop-color="#9b5b13"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#39e36b"/>
+      <stop offset="1" stop-color="#08752c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="120" cy="220" rx="60" ry="9" fill="#000" opacity=".24"/>
+  <path d="M66 43H42c-2 31 12 51 39 61M174 43h24c2 31-12 51-39 61" fill="none" stroke="url(#gold)" stroke-linecap="round" stroke-width="13"/>
+  <path d="M64 32h112v26c0 48-20 75-56 91-36-16-56-43-56-91z" fill="url(#gold)"/>
+  <path d="M78 46h84v13c0 35-13 57-42 71-29-14-42-36-42-71z" fill="#f3cb66" opacity=".5"/>
+  <path d="M120 59l7 17 18 1-14 11 5 18-16-10-16 10 5-18-14-11 18-1z" fill="#08752c"/>
+  <path d="M101 146h38v25h-38z" fill="url(#gold)"/>
+  <path d="M88 169h64v16H88z" fill="url(#green)"/>
+  <path d="M80 185h80v17H80z" fill="url(#gold)"/>
+  <path d="M72 202h96v13H72z" fill="url(#green)"/>
+</svg>
